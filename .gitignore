@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 property_photos/
 .streamlit/
+ikhlas-real-estate-platform/.venv/
+ikhlas-real-estate-platform/node_modules/
+ikhlas-real-estate-platform/.expo/
+ikhlas-real-estate-platform/properties.db
+ikhlas-real-estate-platform/uploads/
+ikhlas-real-estate-platform/.env
