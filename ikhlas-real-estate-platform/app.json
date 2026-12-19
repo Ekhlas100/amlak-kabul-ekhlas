@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Ekhlas Real Estates",
+    "slug": "ikhlas-real-estates",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "اجازه دسترسی به عکس‌ها برای افزودن تصاویر ملک لازم است.",
+          "cameraPermission": "اجازه دسترسی به دوربین برای ثبت تصاویر ملک لازم است."
+        }
+      ]
+    ]
+  }
+}
